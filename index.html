@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Carol &amp; Rômulo — Galeria de Casamento</title>
+<meta name="description" content="Galeria completa do casamento de Carol & Rômulo.">
+<meta name="theme-color" content="#faf8f5">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lh3.googleusercontent.com/d/10UWZvLLsAItqzuMW_II3rfhTjuxDAqY3=w1200">
+<meta property="og:title" content="Carol & Rômulo — Galeria de Casamento">
+<meta property="og:description" content="Todas as fotos do grande dia, por Misael Gonçalves.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a class="bar-name" href="#top">Carol &amp; Rômulo</a>
+  <nav class="chips" id="chips" aria-label="Momentos"></nav>
+  <div class="bar-actions">
+    <button class="icon-btn" id="btnShare" title="Compartilhar galeria" aria-label="Compartilhar galeria"><svg viewBox="0 0 24 24"><path d="M12 15V4m0 0L8 8m4-4l4 4M6 12v7.5h12V12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <button class="icon-btn js-all" title="Baixar todas as fotos" aria-label="Baixar todas as fotos"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <button class="icon-btn" id="btnSlide" title="Apresentação de slides" aria-label="Apresentação de slides">
+      <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-img" id="heroImg"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-text">
+    <p class="eyebrow">Galeria de casamento</p>
+    <h1>Carol <em>&amp;</em> Rômulo</h1>
+    <a class="cta" href="#galeria" id="cta">Ver galeria</a>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"><span></span></div>
+</section>
+
+<section class="quote" id="frase">
+  <blockquote>
+    <p>A <strong>fotografia de casamento</strong><br>não é para o <strong>dia</strong> do casamento.</p>
+    <p>Ela é para <strong>todos os dias</strong> que <em>virão</em>,<br>quando aquele <strong>instante</strong> não puder<br>mais ser <strong>vivido</strong>, <em>apenas lembrado</em>,<br>através das <strong>fotos que permanecerão.</strong></p>
+  </blockquote>
+  <cite>@misaelcgoncalves</cite>
+</section>
+
+<main id="galeria">
+  <div class="intro">
+    <p class="count"><span id="count"></span> fotografias</p>
+    <p class="note">Toque no coração para guardar suas favoritas. Abra uma foto para baixar em alta resolução.</p>
+    <div class="actions">
+      <button class="pill js-all"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Baixar todas</button>
+      <button class="pill js-share"><svg viewBox="0 0 24 24"><path d="M12 15V4m0 0L8 8m4-4l4 4M6 12v7.5h12V12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Compartilhar galeria</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>
+    <p>Você ainda não marcou nenhuma favorita.</p>
+  </div>
+  <div class="loader" id="loader"><i></i><i></i><i></i></div>
+  <div id="sentinel"></div>
+</main>
+
+<footer>
+  <p class="f-names">Carol <em>&amp;</em> Rômulo</p>
+  <div class="actions"><button class="pill js-all"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Baixar todas</button><button class="pill js-share"><svg viewBox="0 0 24 24"><path d="M12 15V4m0 0L8 8m4-4l4 4M6 12v7.5h12V12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Compartilhar galeria</button></div>
+  <a class="totop" href="#top">Voltar ao topo ↑</a>
+</footer>
+
+<div class="lb" id="lb" hidden aria-modal="true" role="dialog">
+  <div class="lb-top">
+    <span class="lb-count" id="lbCount"></span><span class="lb-name" id="lbName"></span>
+    <div class="lb-tools">
+      <button class="icon-btn" id="lbFav" aria-label="Favoritar"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.5 6.4 4.5c2.1 0 3.8 1.2 5.6 3.3 1.8-2.1 3.5-3.3 5.6-3.3 3.7 0 5.5 3.9 4 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
+      <button class="icon-btn" id="lbDown" title="Baixar em alta" aria-label="Baixar em alta resolução"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <button class="icon-btn" id="lbShare" title="Compartilhar foto" aria-label="Compartilhar foto"><svg viewBox="0 0 24 24"><path d="M12 15V4m0 0L8 8m4-4l4 4M6 12v7.5h12V12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <button class="icon-btn" id="lbPlay" aria-label="Slides"><svg viewBox="0 0 24 24" id="playIco"><path d="M8 5v14l11-7z"/></svg></button>
+      <button class="icon-btn" id="lbFs" aria-label="Tela cheia"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <button class="icon-btn" id="lbClose" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    </div>
+  </div>
+  <button class="lb-nav prev" id="lbPrev" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  <button class="lb-nav next" id="lbNext" aria-label="Próxima"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""><div class="lb-spin" id="lbSpin"></div></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="photos.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
