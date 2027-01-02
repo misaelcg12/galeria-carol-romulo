@@ -145,3 +145,10 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offse
 .eyebrow{margin-bottom:16px}
 .hero h1{font-size:clamp(52px,min(11vw,17svh),148px);margin-bottom:0}
 .cta{margin-top:auto;margin-bottom:104px;background:rgba(20,14,10,.28)}
+/* acessibilidade: contraste AA e toque de 44px */
+:root{--mute:#6f675f;--gold-text:#856535}
+.quote em,.f-names em,.pill:hover{color:var(--gold-text)}
+.chip{min-height:44px}
+.icon-btn,.heart{width:44px;height:44px}
+.totop{display:inline-block;padding:14px}
+@media(max-width:760px){.lb-tools{gap:0}.lb-tools .icon-btn{width:44px}.lb-top{padding:8px 6px;gap:4px}.lb-count{letter-spacing:.08em}}

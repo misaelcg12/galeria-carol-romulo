@@ -33,13 +33,13 @@ const chips = $('#chips');
 FILTERS.forEach(f => {
   const b = document.createElement('button');
   b.className = 'chip' + (f.k === 'all' ? ' on' : '');
-  b.textContent = f.label; b.dataset.k = f.k;
+  b.textContent = f.label; b.dataset.k = f.k; b.setAttribute('aria-pressed', f.k === 'all');
   b.onclick = () => setFilter(f.k);
   chips.appendChild(b);
 });
 function setFilter(k) {
   filter = k;
-  chips.querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c.dataset.k === k));
+  chips.querySelectorAll('.chip').forEach(c => { c.classList.toggle('on', c.dataset.k === k); c.setAttribute('aria-pressed', c.dataset.k === k); });
   build();
   const top = $('#galeria').offsetTop - 70;
   if (scrollY > top) scrollTo({ top, behavior: 'smooth' });
