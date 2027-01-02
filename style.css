@@ -152,3 +152,4 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offse
 .icon-btn,.heart{width:44px;height:44px}
 .totop{display:inline-block;padding:14px}
 @media(max-width:760px){.lb-tools{gap:0}.lb-tools .icon-btn{width:44px}.lb-top{padding:8px 6px;gap:4px}.lb-count{letter-spacing:.08em}}
+.chips{justify-content:safe center}
